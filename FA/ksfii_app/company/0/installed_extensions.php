@@ -8,6 +8,46 @@
 $installed_extensions = array (
   1 => 
   array (
+    'package' => 'ksf_FA_RBAC',
+    'name' => 'ksf_FA_RBAC',
+    'version' => '2.4.4',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_RBAC',
+    'active' => true,
+  ),
+  2 => 
+  array (
+    'package' => 'ksf_FA_HRM',
+    'name' => 'ksf_FA_HRM',
+    'version' => '2.4.4',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM',
+    'active' => true,
+  ),
+  3 => 
+  array (
+    'package' => 'ksf_FA_Calendar',
+    'name' => 'ksf_FA_Calendar',
+    'version' => '2.4.4',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Calendar',
+    'active' => true,
+  ),
+  4 => 
+  array (
+    'package' => 'FA_ProductAttributes',
+    'name' => 'FA_ProductAttributes',
+    'version' => '2.4.4',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/FA_ProductAttributes',
+    'active' => 1,
+  ),
+  5 => 
+  array (
     'package' => 'ksf_FA_CRM',
     'name' => 'ksf_FA_CRM',
     'version' => '2.4.3-0',
@@ -16,47 +56,17 @@ $installed_extensions = array (
     'path' => 'modules/ksf_FA_CRM',
     'active' => 1,
   ),
-  2 => 
+  6 => 
   array (
-    'package' => 'ksf_FA_Calendar',
-    'name' => 'ksf_FA_Calendar',
-    'version' => '2.4.19-0',
+    'package' => 'ksf_FA_CRM_Dashboard',
+    'name' => 'ksf_FA_CRM_Dashboard',
+    'version' => '-',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_Calendar',
+    'path' => 'modules/ksf_FA_CRM_Dashboard',
     'active' => 1,
   ),
-  3 => 
-  array (
-    'package' => 'ksf_FA_Contacts',
-    'name' => 'ksf_FA_Contacts',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Contacts',
-    'active' => false,
-  ),
-  4 => 
-  array (
-    'package' => 'ksf_FA_Customer',
-    'name' => 'ksf_FA_Customer',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Customer',
-    'active' => false,
-  ),
-  5 => 
-  array (
-    'package' => 'ksf_FA_Coupons',
-    'name' => 'ksf_FA_Coupons',
-    'version' => '2.4.3-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Coupons',
-    'active' => false,
-  ),
-  6 => 
+  7 => 
   array (
     'package' => 'ksf_FA_DataIntegrity',
     'name' => 'ksf_FA_DataIntegrity',
@@ -66,67 +76,27 @@ $installed_extensions = array (
     'path' => 'modules/ksf_FA_DataIntegrity',
     'active' => 1,
   ),
-  7 => 
-  array (
-    'package' => 'ksf_FA_DynamicPricing',
-    'name' => 'ksf_FA_DynamicPricing',
-    'version' => '2.4.3',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_DynamicPricing',
-    'active' => false,
-  ),
   8 => 
   array (
-    'package' => 'ksf_FA_EmailManager',
-    'name' => 'ksf_FA_EmailManager',
+    'package' => 'ksf_FA_Notes',
+    'name' => 'ksf_FA_Notes',
     'version' => '2.4.3-0',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_EmailManager',
+    'path' => 'modules/ksf_FA_Notes',
     'active' => 1,
   ),
   9 => 
   array (
-    'package' => 'ksf_FA_Employee',
-    'name' => 'ksf_FA_Employee',
+    'package' => 'ksf_FA_Logging',
+    'name' => 'ksf_FA_Logging',
     'version' => '2.4.19-0',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_Employee',
+    'path' => 'modules/ksf_FA_Logging',
     'active' => 1,
   ),
   10 => 
-  array (
-    'package' => 'ksf_FA_ExpenseReport',
-    'name' => 'ksf_FA_ExpenseReport',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_ExpenseReport',
-    'active' => 1,
-  ),
-  11 => 
-  array (
-    'package' => 'ksf_FA_GPG',
-    'name' => 'ksf_FA_GPG',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_GPG',
-    'active' => false,
-  ),
-  12 => 
-  array (
-    'package' => 'ksf_FA_HRM',
-    'name' => 'ksf_FA_HRM',
-    'version' => '2.4.3-1',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_HRM',
-    'active' => 1,
-  ),
-  13 => 
   array (
     'package' => 'ksf_FA_ImportStagingProcessing',
     'name' => 'ksf_FA_ImportStagingProcessing',
@@ -136,24 +106,54 @@ $installed_extensions = array (
     'path' => 'modules/ksf_FA_ImportStagingProcessing',
     'active' => 1,
   ),
+  11 => 
+  array (
+    'package' => 'ksf_FA_Woocommerce',
+    'name' => 'ksf_FA_Woocommerce',
+    'version' => '2.4.3-1',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Woocommerce',
+    'active' => 1,
+  ),
+  12 => 
+  array (
+    'package' => 'ksf_FA_Square',
+    'name' => 'ksf_FA_Square',
+    'version' => '2.4.4',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Square',
+    'active' => 1,
+  ),
+  13 => 
+  array (
+    'package' => 'ksf_FA_RelatedTo',
+    'name' => 'ksf_FA_RelatedTo',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_RelatedTo',
+    'active' => 1,
+  ),
   14 => 
   array (
-    'package' => 'ksf_FA_InvoiceAllocation',
-    'name' => 'ksf_FA_InvoiceAllocation',
+    'package' => 'ksf_FA_Attachments',
+    'name' => 'ksf_FA_Attachments',
     'version' => '2.4.19-0',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_InvoiceAllocation',
+    'path' => 'modules/ksf_FA_Attachments',
     'active' => false,
   ),
   15 => 
   array (
-    'package' => 'ksf_FA_Logging',
-    'name' => 'ksf_FA_Logging',
-    'version' => '2.4.19-0',
+    'package' => 'ksf_FA_Calendar_Webcal',
+    'name' => 'ksf_FA_Calendar_Webcal',
+    'version' => '-',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_Logging',
+    'path' => 'modules/ksf_FA_Calendar_Webcal',
     'active' => 1,
   ),
   16 => 
@@ -168,55 +168,15 @@ $installed_extensions = array (
   ),
   17 => 
   array (
-    'package' => 'ksf_FA_ManageGL',
-    'name' => 'ksf_FA_ManageGL',
-    'version' => '2.4.3-1',
+    'package' => 'ksf_FA_MeetingBooking',
+    'name' => 'ksf_FA_MeetingBooking',
+    'version' => '-',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_ManageGL',
-    'active' => false,
+    'path' => 'modules/ksf_FA_MeetingBooking',
+    'active' => 1,
   ),
   18 => 
-  array (
-    'package' => 'ksf_FA_ManufacturerConsolidation',
-    'name' => 'ksf_FA_ManufacturerConsolidation',
-    'version' => '2.4.19-1.0.0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_ManufacturerConsolidation',
-    'active' => false,
-  ),
-  19 => 
-  array (
-    'package' => 'ksf_FA_Notes',
-    'name' => 'ksf_FA_Notes',
-    'version' => '2.4.3-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Notes',
-    'active' => 1,
-  ),
-  20 => 
-  array (
-    'package' => 'ksf_FA_ProjectManagement',
-    'name' => 'ksf_FA_ProjectManagement',
-    'version' => '2.4.3-1',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_ProjectManagement',
-    'active' => 1,
-  ),
-  21 => 
-  array (
-    'package' => 'ksf_FA_PurchaseOrderTracking',
-    'name' => 'ksf_FA_PurchaseOrderTracking',
-    'version' => '2.4.19-1.0.0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_PurchaseOrderTracking',
-    'active' => false,
-  ),
-  22 => 
   array (
     'package' => 'ksf_FA_QuickBudget',
     'name' => 'ksf_FA_QuickBudget',
@@ -226,77 +186,57 @@ $installed_extensions = array (
     'path' => 'modules/ksf_FA_QuickBudget',
     'active' => 1,
   ),
-  23 => 
+  19 => 
   array (
-    'package' => 'ksf_FA_RBAC',
-    'name' => 'ksf_FA_RBAC',
-    'version' => '2.4.19-0',
+    'package' => 'ksf_bank_import',
+    'name' => 'ksf_bank_import',
+    'version' => '2.4.3-1',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_RBAC',
+    'path' => 'modules/ksf_bank_import',
+    'active' => 1,
+  ),
+  20 => 
+  array (
+    'package' => 'ksf_FA_CRM_Email',
+    'name' => 'ksf_FA_CRM_Email',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Email',
+    'active' => 1,
+  ),
+  21 => 
+  array (
+    'package' => 'ksf_FA_CRM_Helpdesk',
+    'name' => 'ksf_FA_CRM_Helpdesk',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Helpdesk',
+    'active' => 1,
+  ),
+  22 => 
+  array (
+    'package' => 'ksf_FA_HRM_TimeTrackingPayrollIntegration',
+    'name' => 'ksf_FA_HRM_TimeTrackingPayrollIntegration',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_TimeTrackingPayrollIntegration',
+    'active' => 1,
+  ),
+  23 => 
+  array (
+    'package' => 'ksf_FA_SupportTickets',
+    'name' => 'ksf_FA_SupportTickets',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_SupportTickets',
     'active' => 1,
   ),
   24 => 
-  array (
-    'package' => 'ksf_FA_RelatedTo',
-    'name' => 'ksf_FA_RelatedTo',
-    'version' => '2.4.3-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_RelatedTo',
-    'active' => 1,
-  ),
-  25 => 
-  array (
-    'package' => 'ksf_FA_Rep_SalesGroups',
-    'name' => 'ksf_FA_Rep_SalesGroups',
-    'version' => '2.4.19',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Rep_SalesGroups',
-    'active' => false,
-  ),
-  26 => 
-  array (
-    'package' => 'ksf_FA_SerialNumber',
-    'name' => 'ksf_FA_SerialNumber',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_SerialNumber',
-    'active' => false,
-  ),
-  27 => 
-  array (
-    'package' => 'ksf_FA_Shipping',
-    'name' => 'ksf_FA_Shipping',
-    'version' => '2.4.3-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Shipping',
-    'active' => false,
-  ),
-  28 => 
-  array (
-    'package' => 'ksf_FA_Square',
-    'name' => 'ksf_FA_Square',
-    'version' => '2.4.4',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Square',
-    'active' => 1,
-  ),
-  29 => 
-  array (
-    'package' => 'ksf_FA_StockTurnover',
-    'name' => 'ksf_FA_StockTurnover',
-    'version' => '2.4.19-1.0.0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_StockTurnover',
-    'active' => false,
-  ),
-  30 => 
   array (
     'package' => 'ksf_FA_Upc2Item',
     'name' => 'ksf_FA_Upc2Item',
@@ -304,66 +244,36 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Upc2Item',
-    'active' => false,
-  ),
-  31 => 
-  array (
-    'package' => 'ksf_FA_Users',
-    'name' => 'ksf_FA_Users',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Users',
     'active' => 1,
   ),
-  32 => 
+  25 => 
   array (
-    'package' => 'ksf_FA_Wallet',
-    'name' => 'ksf_FA_Wallet',
-    'version' => '2.4.3-0',
+    'package' => 'ksf_formbuilder',
+    'name' => 'ksf_formbuilder',
+    'version' => '-',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_Wallet',
-    'active' => false,
+    'path' => 'modules/ksf_formbuilder',
+    'active' => 1,
   ),
-  33 => 
+  26 => 
   array (
-    'package' => 'ksf_FA_Warehouse',
-    'name' => 'ksf_FA_Warehouse',
-    'version' => '2.4.19-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Warehouse',
-    'active' => false,
-  ),
-  34 => 
-  array (
-    'package' => 'ksf_FA_Woocommerce',
-    'name' => 'ksf_FA_Woocommerce',
+    'package' => 'ksf_FA_Amortization',
+    'name' => 'ksf_FA_Amortization',
     'version' => '2.4.3-1',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_FA_Woocommerce',
+    'path' => 'modules/ksf_FA_Amortization',
     'active' => 1,
   ),
-  35 => 
+  27 => 
   array (
-    'package' => 'ksf_FA_Workflow',
-    'name' => 'ksf_FA_Workflow',
-    'version' => '2.4.3-0',
-    'available' => '',
-    'type' => 'extension',
-    'path' => 'modules/ksf_FA_Workflow',
-    'active' => false,
-  ),
-  36 => 
-  array (
-    'package' => 'ksf_fa_downloader',
-    'name' => 'ksf_fa_downloader',
+    'package' => 'ksf_FA_Investments',
+    'name' => 'ksf_FA_Investments',
     'version' => '2.4.3-1',
     'available' => '',
     'type' => 'extension',
-    'path' => 'modules/ksf_fa_downloader',
+    'path' => 'modules/ksf_FA_Investments',
     'active' => 1,
   ),
 );
