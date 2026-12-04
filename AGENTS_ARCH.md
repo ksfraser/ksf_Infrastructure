@@ -1074,6 +1074,36 @@ After creating/editing `_init/config`, update the cached `version` there too
 `_init/config` for already-cached entries. Bind mounts are live; no container
 restart is required.
 
+### Activate extension return codes and error surfacing (verified 2026-12)
+
+`activate_extension($company, $check_only)` return values are honoured by
+`admin/inst_module.php:206-236`:
+
+| Return value | Meaning | FA behaviour |
+|---|---|---|
+| `true` | Activation succeeded | `active` flag flipped, `write_extensions()` runs |
+| `false` | Activation failed | Warning displayed, `active` flag **not** flipped, `write_extensions()` still runs for other rows |
+| `null` | No change / not applicable | Treated as success, `active` flag not modified |
+
+**How to surface errors:** From `activate_extension($company, false)`:
+- Call `display_warning(_('...'))` with a user-facing message
+- `return false`
+- The warning renders on the activation screen; the summary line reads
+  "Status change for some extensions failed."
+
+**Never** call `end_page(); exit;` or `trigger_error(E_USER_ERROR)` from
+`activate_extension()` — that aborts the whole request with a blank page
+instead of rendering the activation screen with the warning. If SQL/schema
+work fails, use `display_warning()` + `return false` so the admin sees the
+error on the extensions page.
+
+**Idempotent SQL:** One SQL file per table (`0_<table>.sql`), gated by table
+name in `update_databases()`. `db_import()` skips files whose gate table
+already exists, so partially-installed databases can complete remaining
+tables on re-activation. Never use bare `ALTER TABLE ... ADD COLUMN`
+without `IF NOT EXISTS` column-existence checks — a duplicate column error
+kills activation with no visible message.
+
 ### Event-Driven Architecture
 
 **Every CRUD action that affects cross-module state MUST emit an event.** See
