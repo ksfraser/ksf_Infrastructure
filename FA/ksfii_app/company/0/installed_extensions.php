@@ -294,7 +294,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Coupons',
-    'active' => false,
+    'active' => 1,
   ),
   30 => 
   array (
@@ -444,7 +444,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_EmailManager',
-    'active' => false,
+    'active' => 1,
   ),
   45 => 
   array (
@@ -464,7 +464,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_ManageGL',
-    'active' => false,
+    'active' => 1,
   ),
   47 => 
   array (
@@ -474,7 +474,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_KnowledgeBase',
-    'active' => false,
+    'active' => 1,
   ),
   48 => 
   array (
@@ -484,7 +484,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Onboarding',
-    'active' => false,
+    'active' => 1,
   ),
   49 => 
   array (
@@ -494,7 +494,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_ProjectManagement',
-    'active' => false,
+    'active' => 1,
   ),
   50 => 
   array (
@@ -504,7 +504,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_SerialNumber',
-    'active' => false,
+    'active' => 1,
   ),
   51 => 
   array (
@@ -514,7 +514,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Workflow',
-    'active' => false,
+    'active' => 1,
   ),
   52 => 
   array (
@@ -524,7 +524,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_InvoiceAllocation',
-    'active' => false,
+    'active' => 1,
   ),
   53 => 
   array (
@@ -534,7 +534,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Forms',
-    'active' => false,
+    'active' => 1,
   ),
   54 => 
   array (
@@ -544,7 +544,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Fleet',
-    'active' => false,
+    'active' => 1,
   ),
   55 => 
   array (
@@ -554,7 +554,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_GPG',
-    'active' => false,
+    'active' => 1,
   ),
   56 => 
   array (
@@ -564,7 +564,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_HRM_Performance',
-    'active' => false,
+    'active' => 1,
   ),
   57 => 
   array (
@@ -574,7 +574,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_HRM_Onboarding',
-    'active' => false,
+    'active' => 1,
   ),
   58 => 
   array (
@@ -584,7 +584,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_HRM_Training',
-    'active' => false,
+    'active' => 1,
   ),
   59 => 
   array (
@@ -594,7 +594,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_HRM_Contracts',
-    'active' => false,
+    'active' => 1,
   ),
   60 => 
   array (
@@ -604,7 +604,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_HRM_Employee',
-    'active' => false,
+    'active' => 1,
   ),
   61 => 
   array (
@@ -624,7 +624,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Marketing',
-    'active' => false,
+    'active' => 1,
   ),
   63 => 
   array (
@@ -634,7 +634,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_OrgChart',
-    'active' => false,
+    'active' => 1,
   ),
   64 => 
   array (
@@ -644,7 +644,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Performance',
-    'active' => false,
+    'active' => 1,
   ),
   65 => 
   array (
@@ -654,7 +654,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Roster',
-    'active' => false,
+    'active' => 1,
   ),
   66 => 
   array (
@@ -664,7 +664,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Training',
-    'active' => false,
+    'active' => 1,
   ),
   67 => 
   array (
@@ -674,7 +674,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_product_import',
-    'active' => false,
+    'active' => 1,
   ),
   68 => 
   array (
@@ -684,7 +684,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_fa_downloader',
-    'active' => false,
+    'active' => 1,
   ),
   69 => 
   array (
