@@ -144,7 +144,7 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Attachments',
-    'active' => false,
+    'active' => 1,
   ),
   15 => 
   array (
@@ -274,6 +274,446 @@ $installed_extensions = array (
     'available' => '',
     'type' => 'extension',
     'path' => 'modules/ksf_FA_Investments',
+    'active' => 1,
+  ),
+  28 => 
+  array (
+    'package' => 'ksf_FA_Contacts',
+    'name' => 'ksf_FA_Contacts',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Contacts',
+    'active' => 1,
+  ),
+  29 => 
+  array (
+    'package' => 'ksf_FA_Coupons',
+    'name' => 'ksf_FA_Coupons',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Coupons',
+    'active' => false,
+  ),
+  30 => 
+  array (
+    'package' => 'ksf_FA_Customer',
+    'name' => 'ksf_FA_Customer',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Customer',
+    'active' => 1,
+  ),
+  31 => 
+  array (
+    'package' => 'ksf_FA_ExpenseReport',
+    'name' => 'ksf_FA_ExpenseReport',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_ExpenseReport',
+    'active' => 1,
+  ),
+  32 => 
+  array (
+    'package' => 'ksf_FA_FormBuilder',
+    'name' => 'ksf_FA_FormBuilder',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_FormBuilder',
+    'active' => false,
+  ),
+  33 => 
+  array (
+    'package' => 'ksf_FA_Wallet',
+    'name' => 'ksf_FA_Wallet',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Wallet',
+    'active' => false,
+  ),
+  34 => 
+  array (
+    'package' => 'ksf_FA_CRM_CustomerTypes',
+    'name' => 'ksf_FA_CRM_CustomerTypes',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_CustomerTypes',
+    'active' => 1,
+  ),
+  35 => 
+  array (
+    'package' => 'ksf_FA_CRM_Leads',
+    'name' => 'ksf_FA_CRM_Leads',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Leads',
+    'active' => 1,
+  ),
+  36 => 
+  array (
+    'package' => 'ksf_FA_CRM_Marketing',
+    'name' => 'ksf_FA_CRM_Marketing',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Marketing',
+    'active' => 1,
+  ),
+  37 => 
+  array (
+    'package' => 'ksf_FA_CRM_Meetings',
+    'name' => 'ksf_FA_CRM_Meetings',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Meetings',
+    'active' => 1,
+  ),
+  38 => 
+  array (
+    'package' => 'ksf_FA_CRM_Opportunities',
+    'name' => 'ksf_FA_CRM_Opportunities',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Opportunities',
+    'active' => false,
+  ),
+  39 => 
+  array (
+    'package' => 'ksf_FA_CRM_Quotes',
+    'name' => 'ksf_FA_CRM_Quotes',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Quotes',
+    'active' => 1,
+  ),
+  40 => 
+  array (
+    'package' => 'ksf_FA_CRM_Realms',
+    'name' => 'ksf_FA_CRM_Realms',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Realms',
+    'active' => 1,
+  ),
+  41 => 
+  array (
+    'package' => 'ksf_FA_CRM_Tags',
+    'name' => 'ksf_FA_CRM_Tags',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Tags',
+    'active' => false,
+  ),
+  42 => 
+  array (
+    'package' => 'ksf_FA_CRM_Territories',
+    'name' => 'ksf_FA_CRM_Territories',
+    'version' => '-',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Territories',
+    'active' => false,
+  ),
+  43 => 
+  array (
+    'package' => 'ksf_FA_Contact',
+    'name' => 'ksf_FA_Contact',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Contact',
+    'active' => 1,
+  ),
+  44 => 
+  array (
+    'package' => 'ksf_FA_EmailManager',
+    'name' => 'ksf_FA_EmailManager',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_EmailManager',
+    'active' => false,
+  ),
+  45 => 
+  array (
+    'package' => 'ksf_FA_DynamicPricing',
+    'name' => 'ksf_FA_DynamicPricing',
+    'version' => '2.4.3',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_DynamicPricing',
+    'active' => 1,
+  ),
+  46 => 
+  array (
+    'package' => 'ksf_FA_ManageGL',
+    'name' => 'ksf_FA_ManageGL',
+    'version' => '2.4.3-1',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_ManageGL',
+    'active' => false,
+  ),
+  47 => 
+  array (
+    'package' => 'ksf_FA_KnowledgeBase',
+    'name' => 'ksf_FA_KnowledgeBase',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_KnowledgeBase',
+    'active' => false,
+  ),
+  48 => 
+  array (
+    'package' => 'ksf_FA_Onboarding',
+    'name' => 'ksf_FA_Onboarding',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Onboarding',
+    'active' => false,
+  ),
+  49 => 
+  array (
+    'package' => 'ksf_FA_ProjectManagement',
+    'name' => 'ksf_FA_ProjectManagement',
+    'version' => '2.4.3-1',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_ProjectManagement',
+    'active' => false,
+  ),
+  50 => 
+  array (
+    'package' => 'ksf_FA_SerialNumber',
+    'name' => 'ksf_FA_SerialNumber',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_SerialNumber',
+    'active' => false,
+  ),
+  51 => 
+  array (
+    'package' => 'ksf_FA_Workflow',
+    'name' => 'ksf_FA_Workflow',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Workflow',
+    'active' => false,
+  ),
+  52 => 
+  array (
+    'package' => 'ksf_FA_InvoiceAllocation',
+    'name' => 'ksf_FA_InvoiceAllocation',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_InvoiceAllocation',
+    'active' => false,
+  ),
+  53 => 
+  array (
+    'package' => 'ksf_FA_Forms',
+    'name' => 'ksf_FA_Forms',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Forms',
+    'active' => false,
+  ),
+  54 => 
+  array (
+    'package' => 'ksf_FA_Fleet',
+    'name' => 'ksf_FA_Fleet',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Fleet',
+    'active' => false,
+  ),
+  55 => 
+  array (
+    'package' => 'ksf_FA_GPG',
+    'name' => 'ksf_FA_GPG',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_GPG',
+    'active' => false,
+  ),
+  56 => 
+  array (
+    'package' => 'ksf_FA_HRM_Performance',
+    'name' => 'ksf_FA_HRM_Performance',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_Performance',
+    'active' => false,
+  ),
+  57 => 
+  array (
+    'package' => 'ksf_FA_HRM_Onboarding',
+    'name' => 'ksf_FA_HRM_Onboarding',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_Onboarding',
+    'active' => false,
+  ),
+  58 => 
+  array (
+    'package' => 'ksf_FA_HRM_Training',
+    'name' => 'ksf_FA_HRM_Training',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_Training',
+    'active' => false,
+  ),
+  59 => 
+  array (
+    'package' => 'ksf_FA_HRM_Contracts',
+    'name' => 'ksf_FA_HRM_Contracts',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_Contracts',
+    'active' => false,
+  ),
+  60 => 
+  array (
+    'package' => 'ksf_FA_HRM_Employee',
+    'name' => 'ksf_FA_HRM_Employee',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_Employee',
+    'active' => false,
+  ),
+  61 => 
+  array (
+    'package' => 'ksf_FA_JobDescriptions',
+    'name' => 'ksf_FA_JobDescriptions',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_JobDescriptions',
+    'active' => false,
+  ),
+  62 => 
+  array (
+    'package' => 'ksf_FA_Marketing',
+    'name' => 'ksf_FA_Marketing',
+    'version' => '2.4.19-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Marketing',
+    'active' => false,
+  ),
+  63 => 
+  array (
+    'package' => 'ksf_FA_OrgChart',
+    'name' => 'ksf_FA_OrgChart',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_OrgChart',
+    'active' => false,
+  ),
+  64 => 
+  array (
+    'package' => 'ksf_FA_Performance',
+    'name' => 'ksf_FA_Performance',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Performance',
+    'active' => false,
+  ),
+  65 => 
+  array (
+    'package' => 'ksf_FA_Roster',
+    'name' => 'ksf_FA_Roster',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Roster',
+    'active' => false,
+  ),
+  66 => 
+  array (
+    'package' => 'ksf_FA_Training',
+    'name' => 'ksf_FA_Training',
+    'version' => '2.4.3-0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_Training',
+    'active' => false,
+  ),
+  67 => 
+  array (
+    'package' => 'ksf_FA_product_import',
+    'name' => 'ksf_FA_product_import',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_product_import',
+    'active' => false,
+  ),
+  68 => 
+  array (
+    'package' => 'ksf_fa_downloader',
+    'name' => 'ksf_fa_downloader',
+    'version' => '2.4.3-1',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_fa_downloader',
+    'active' => false,
+  ),
+  69 => 
+  array (
+    'package' => 'ksf_FA_CRM_Activity',
+    'name' => 'ksf_FA_CRM_Activity',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Activity',
+    'active' => 1,
+  ),
+  70 => 
+  array (
+    'package' => 'ksf_FA_CRM_Communications',
+    'name' => 'ksf_FA_CRM_Communications',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Communications',
+    'active' => 1,
+  ),
+  71 => 
+  array (
+    'package' => 'ksf_FA_CRM_Contracts',
+    'name' => 'ksf_FA_CRM_Contracts',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_CRM_Contracts',
     'active' => 1,
   ),
 );

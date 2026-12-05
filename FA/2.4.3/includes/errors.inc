@@ -91,10 +91,12 @@ function error_handler($errno, $errstr, $file, $line) {
 
 function exception_handler($exception)
 {
-	error_handler(E_ERROR, sprintf(_("Unhandled exception [%s]: %s."), $exception->getCode(), $exception->getMessage()),
-		 $exception->getFile(), $exception->getLine());
-	end_page();
+    header('Content-Type: text/plain');
+    echo 'PARSE ERROR: ' . $exception->getMessage() . "\n";
+    echo 'FILE: ' . $exception->getFile() . "\n";
+    echo 'LINE: ' . $exception->getLine() . "\n";
 }
+
 //------------------------------------------------------------------------------
 //	Formats system messages before insert them into message <div>
 // FIX center is unused now

@@ -161,6 +161,14 @@ $installed_extensions = array (
   ),
   21 =>
   array (
+    'package' => 'ksf_FA_HRM_LeaveApproval',
+    'name' => 'ksf_FA_HRM_LeaveApproval',
+    'version' => '2.4.0',
+    'available' => '',
+    'type' => 'extension',
+    'path' => 'modules/ksf_FA_HRM_LeaveApproval',
+    'active' => false,
+  ),
   22 =>
   array (
     'package' => 'ksf_FA_HRM_Performance',
